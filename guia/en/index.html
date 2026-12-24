@@ -111,7 +111,7 @@
   body.light .bad{color:#a83426}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px 6px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -127,7 +127,7 @@
     <a class="sec" href="#ferramentas">Tools</a>
     <a class="sec" href="#guia">The 4 steps</a>
     <a class="sec" href="#planos">Plans</a>
-    <a class="sec" href="#kit">Kit</a>
+    <a class="sec" href="#pecas-kit">Kit</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
     <a class="btn" href="https://github.com/inematds/claude-escritorio" target="_blank" rel="noopener">GitHub</a>
@@ -151,7 +151,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>This is a free kit for using Claude as your office: write documents, build presentations, create designs, and, on some plans, data dashboards and animations. It is for people working solo or in small teams who are tired of explaining their brand and business every time. The kit includes a “who I am” template to paste into a Claude Project, ready-to-use prompts for each tool, and a checklist of what each plan includes. All you need is a Claude account (the free plan already works for Docs, Slides, and Design) and a browser.</p>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>See the project on video</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -196,6 +196,59 @@
     <span>3 · First template</span><span class="arr">→</span>
     <span>4 · Reuse</span>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free, and the kit does not charge for usage. You need a Claude account: the free plan already works for Docs, Slides, and Design. Dashboards requires a paid plan, and Motion requires Team or Enterprise. Check the pricing on the official website.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Claude interviews you, builds your brand, and creates documents, slides, designs, dashboards, and animations. Each request counts against your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Nothing to install or run. The kit is text to copy and paste, plus a checklist to review. Reading and filling it in uses no AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The kit does not call any API. Only the dashboard can use, if you want, a connected database or app, which may have its own charges.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Fill in the context template and paste it into the Project</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Or let Claude interview you and write the context</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Turn your brand into a design system</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Create your first piece: a proposal in slides, a document, or a post</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Build a data dashboard (optional, paid plans only)</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Create a short animation (optional, Team and Enterprise only)</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Save the approved piece as a template and reuse it</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Check your plan, numbers, and access before sharing</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The table of what each plan includes was checked on 04/11/2026 and is in <code>kit/checklist-planos.md</code>; plans change, so check the official website before subscribing.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you set up your office in Claude: you explain your business and brand once and use that across documents, presentations, and design pieces. You get everything in the list below. It's free and it's all just text to copy; you need a Claude account, and dashboards and animations depend on your plan.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>“Who I am” template</strong><span>includes the fields about you, your offer, your clients, and your tone, to fill in and paste into a Claude Project.</span></div></li>
+<li><div><strong>Interview prompt</strong><span>has Claude ask you one question at a time and write the “who I am” text from your answers.</span></div></li>
+<li><div><strong>Brand prompt</strong><span>asks Claude for a brand guide, with colors, fonts, and logo, based on a PDF, screenshots of your site, or your logo.</span></div></li>
+<li><div><strong>Slide proposal prompt</strong><span>turns your meeting notes into a proposal of up to 10 slides and asks for your OK before building it.</span></div></li>
+<li><div><strong>Document prompts</strong><span>help you create manuals and reports, ask for a review of your text, and organize your plan for the week.</span></div></li>
+<li><div><strong>Design piece prompt</strong><span>asks for three versions of a post, flyer, or sales page with your brand, so you can pick one.</span></div></li>
+<li><div><strong>Dashboard and animation prompts</strong><span>help you choose the numbers and build a dashboard (paid plans) or a short animation (Team and Enterprise only).</span></div></li>
+<li><div><strong>Prompts for reuse</strong><span>turn an approved piece into a written template and ask for the next one by changing only what's new.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Filled-in example</strong><span>shows the complete “who I am” template, with a fictional consulting firm that serves clinics.</span></div></li>
+<li><div><strong>Brand check sheet</strong><span>lists colors, fonts, logo, and image style, so you can check what Claude put together.</span></div></li>
+<li><div><strong>Plan checklist</strong><span>shows what each Claude plan included as of November 4, 2026, and what to check before sharing a piece.</span></div></li>
+<li><div><strong>Kit in English and Spanish</strong><span>includes the same templates, prompts, and checklist in English; the Spanish version is in a folder next to it.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
@@ -302,7 +355,7 @@ Show me only what changed from the template before building the whole thing.</pr
   </div>
 </div></section>
 
-<section id="kit"><div class="wrap">
+<section id="pecas-kit"><div class="wrap">
   <span class="chip">The kit</span>
   <h2>Ready-to-copy files</h2>
   <p class="sub">Click a filename to open it on GitHub. Use the <strong>Copy raw file</strong> button (two-page icon in the upper-right corner above the text), then paste into Claude. You don’t need a GitHub account.</p>
